@@ -1,8 +1,9 @@
 {
 	"name": "tierlist",
-	"description": "{{mode}} Tier List — {{burst}}",
+	"description": "Show the Prydwen tier list for all NIKKE characters",
 	"noMatch": "No characters match the current filters.",
 	"loading": "Loading tier list...",
+	"imageDescription": "{{mode}} Tier List — {{burst}}",
 	"descriptionSimple": "{{mode}} Tier List",
 	"header": "## 【 {{mode}} - Tierlist 】",
 	"viewOnPrydwen": "View on Prydwen",
