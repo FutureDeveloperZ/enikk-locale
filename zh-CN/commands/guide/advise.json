@@ -1,8 +1,9 @@
 {
 	"name": "建议",
-	"description": "Showing all {{count}} scenarios",
+	"description": "View advise scenarios for a Nikke",
 	"askNikke": "Which Nikke's advise scenarios would you like to view?",
 	"notFound": "No advise scenarios found for \"{{nikke}}\".",
 	"title": "{{nikke}} — Advise Scenarios",
+	"subtitle": "Showing all {{count}} scenarios",
 	"fetchError": "Failed to fetch advise data."
 }
