@@ -1,8 +1,9 @@
 {
 	"name": "asesorar",
-	"description": "Mostrando todos los escenarios ({{count}})",
+	"description": "View advise scenarios for a Nikke",
 	"askNikke": "¿Los escenarios de qué Nikke te gustaría consultar?",
 	"notFound": "No se encontraron escenarios de asesoramiento para \"{{nikke}}\".",
 	"title": "{{nikke}} — Escenarios de Asesoramiento",
+	"subtitle": "Showing all {{count}} scenarios",
 	"fetchError": "Error al extraer datos de asesoramiento."
 }

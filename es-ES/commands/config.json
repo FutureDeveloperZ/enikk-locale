@@ -68,6 +68,12 @@
     "enabled": "Se habilitaron los embeds de BlaBlaLink.",
     "disabled": "Se deshabilitaron los embeds de BlaBlaLink."
   },
+  "blablaProfile": {
+    "title": "BlaBla Profile",
+    "description": "Toggle automatic BlaBlaLink profile embeds",
+    "enabled": "BlaBlaLink profile embeds are now enabled.",
+    "disabled": "BlaBlaLink profile embeds are now disabled."
+  },
   "ark": {
     "title": "Anuncios Diarios",
     "description": "Resumen diario de evento, publicado en el canal elegido.",
